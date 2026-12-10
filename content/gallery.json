@@ -1,0 +1,24 @@
+{
+  "images": [
+    {
+      "image": "images/icon01-03.jpg",
+      "description": "Aliyu Samaila at his desk.",
+      "category": "THE ICON: Issue 01"
+    },
+    {
+      "image": "images/icon01-04.jpg",
+      "description": "Pinstripe, collar and tie. The Formé.",
+      "category": "THE ICON: Issue 01"
+    },
+    {
+      "image": "images/icon01-01.jpg",
+      "description": "Issue 01 cover.",
+      "category": "THE ICON: Issue 01"
+    },
+    {
+      "image": "images/icon01-08.jpg",
+      "description": "The Formé, bespoke tailoring, Kano.",
+      "category": "THE ICON: Issue 01"
+    }
+  ]
+}

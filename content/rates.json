@@ -1,0 +1,148 @@
+{
+  "offer": "Founding launch offer, for our first 15 paying clients: 20% off Editorial Photography, 40% off Films and Full Production Special Editions.",
+  "groups": [
+    {
+      "name": "Brand & Artist Films",
+      "tiers": [
+        {
+          "name": "Short, 30–60s",
+          "price": "₦60,000",
+          "was": "₦100,000",
+          "time": "5 days after the shoot",
+          "includes": "Concept and shot list\n1 shoot day, 1 location\n1 main cut (16:9 or 9:16) and 1 alternate format cutdown\nColour grade and sound design\n2 revision rounds",
+          "form": "film"
+        },
+        {
+          "name": "Signature, 60–90s",
+          "price": "₦120,000",
+          "was": "₦200,000",
+          "time": "5 days after the shoot",
+          "includes": "Everything in Short\n3 vertical social cutdowns\n1 edited behind-the-scenes reel\n5 retouched editorial stills",
+          "form": "film"
+        }
+      ]
+    },
+    {
+      "name": "Editorial Photography",
+      "tiers": [
+        {
+          "name": "Frame",
+          "price": "₦28,000",
+          "was": "₦35,000",
+          "time": "3 days after the shoot",
+          "includes": "1 concept, 1 look, 1 location\n10 retouched high-res images\n1 revision round",
+          "form": "photo"
+        },
+        {
+          "name": "Signature",
+          "price": "₦52,000",
+          "was": "₦65,000",
+          "time": "5 days after the shoot",
+          "includes": "Custom moodboard\n2–3 looks, 1 location\n20 retouched high-res images with a lead hero image\n2 revision rounds",
+          "form": "photo"
+        }
+      ]
+    },
+    {
+      "name": "THE ICON Special Edition",
+      "tiers": [
+        {
+          "name": "Full Production, 8 pages",
+          "price": "₦60,000",
+          "was": "₦100,000",
+          "time": "3 days after shoot and interview",
+          "includes": "Creative direction and on-set editorial shoot\nUp to 8 final images and a cover\nWritten interview and copywriting\n8-page layout, interactive PDF and Instagram carousel\n2 revision rounds",
+          "form": "icon-full"
+        },
+        {
+          "name": "Remote, 8 pages",
+          "price": "₦40,000",
+          "was": "",
+          "time": "48–72 hours after we receive your assets",
+          "includes": "Curation of your existing high-res shoot\nWritten interview and copywriting\n8-page layout, interactive PDF and Instagram carousel\n2 revision rounds\nShoot not included. Flat rate, worldwide",
+          "form": "icon-remote"
+        }
+      ]
+    },
+    {
+      "name": "Creative Direction",
+      "tiers": [
+        {
+          "name": "Direction Pack",
+          "price": "₦35,000",
+          "was": "",
+          "time": "48 hours",
+          "includes": "Creative treatment and visual moodboard\nDetailed shot list\nLighting and styling guide\n1 revision round\nFilming and editing not included",
+          "form": "direction"
+        }
+      ]
+    }
+  ],
+  "addons": [
+    {
+      "name": "Extra look or outfit",
+      "price": "+₦15,000",
+      "photo": true,
+      "zineFull": false,
+      "zineRemote": false
+    },
+    {
+      "name": "Extra zine page",
+      "price": "+₦5,000 per page",
+      "photo": false,
+      "zineFull": true,
+      "zineRemote": true
+    },
+    {
+      "name": "Full raw photo or footage archive",
+      "price": "+₦15,000",
+      "photo": true,
+      "zineFull": true,
+      "zineRemote": false
+    },
+    {
+      "name": "Same-day or 24-hour rush delivery",
+      "price": "+30% of package price",
+      "photo": true,
+      "zineFull": true,
+      "zineRemote": true
+    },
+    {
+      "name": "Re-upload of files after 30 days",
+      "price": "₦5,000",
+      "photo": false,
+      "zineFull": false,
+      "zineRemote": false
+    }
+  ],
+  "terms": [
+    {
+      "title": "Deposit and balance",
+      "text": "A 50% non-refundable deposit secures your shoot date. The date is reserved only once it clears. The other 50% is due before we release the final files."
+    },
+    {
+      "title": "Rescheduling and cancellation",
+      "text": "More than 48 hours before the shoot, you get one free reschedule and your deposit moves with it. Under 48 hours or same day, a new date needs a ₦10,000 rebooking fee. Without it, you can keep the original date or pause until the fee is paid. Cancelling completely forfeits the deposit."
+    },
+    {
+      "title": "Production expenses",
+      "text": "Packages cover our creative direction, filming or photography, lighting and post-production. You cover studio rental, special props, wardrobe, makeup and distant transport."
+    },
+    {
+      "title": "Permissions and releases",
+      "text": "You secure location permissions, venue approvals, and consent from any models, actors or guests in the shoot."
+    },
+    {
+      "title": "Usage, copyright and credit",
+      "text": "Once paid in full, you are licensed to use the final work for personal or commercial brand promotion. Cruzative Studio keeps the copyright, portfolio rights and behind-the-scenes marketing rights. Credit @cruzative.studio when you post."
+    },
+    {
+      "title": "Posting on Instagram",
+      "text": "We each post on our own account and tag each other in captions. We don't use Collaborator invites."
+    },
+    {
+      "title": "File hosting",
+      "text": "Final files stay on our cloud link for 30 days after delivery. Re-uploading an expired link costs ₦5,000."
+    }
+  ]
+}

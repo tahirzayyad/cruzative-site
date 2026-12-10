@@ -1,0 +1,19 @@
+{
+  "intro": "One standout creative, founder or brand shaping culture, every month. We also make Special Editions for launches, albums, collections and rebrands.",
+  "monthly": "We pick it. Mostly from our own scouting, partly from your nominations, and always under our creative direction.",
+  "special": "Eight pages under your name. You approve the interview topics, show your products and links, and own the zine for your rollout. Full production ₦60,000, remote ₦40,000.",
+  "issues": [
+    {
+      "title": "Issue 01 · December 2026",
+      "pages": [
+        "images/icon01-01.jpg",
+        "images/icon01-03.jpg",
+        "images/icon01-04.jpg",
+        "images/icon01-05.jpg",
+        "images/icon01-06.jpg",
+        "images/icon01-07.jpg",
+        "images/icon01-08.jpg"
+      ]
+    }
+  ]
+}
