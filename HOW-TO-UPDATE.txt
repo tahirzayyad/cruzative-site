@@ -1,0 +1,22 @@
+CRUZATIVE STUDIO WEBSITE: GOING LIVE AND UPDATING IT (all free plans)
+
+ONE-TIME SETUP (easiest on a laptop)
+1. Unzip this folder.
+2. Make a GitHub account (github.com). Create a new repository called cruzative-site.
+3. Upload everything INSIDE this folder to it, keeping the "content" and "images" folders.
+4. Make a Cloudflare account. Under Workers & Pages, create a Pages project from that repository.
+   No framework and no build command. You get a free web address.
+5. Go to app.pagescms.org, sign in with GitHub and open cruzative-site.
+   If it says there is no configuration (the hidden .pages.yml did not upload),
+   open Configuration and paste in everything from pages-config.txt, then save.
+
+EVERY UPDATE AFTER THAT (phone or laptop)
+Open app.pagescms.org, pick a section, change it, press Save.
+The live site updates a few minutes later.
+
+TIPS
+- Gallery: add a picture, a description and a category. Type the category exactly
+  the same each time and it appears once in the site's list.
+- Resize big photos to about 2000px on the long side first, so the site stays fast.
+- Videos must be under 25 MB. For longer films, paste a link instead.
+- Update "Founding spots taken" when a client pays.

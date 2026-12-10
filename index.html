@@ -1,0 +1,318 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<link rel="icon" href="images/favicon.png">
+<style>body{margin:0}[hidden]{display:none!important}img{max-width:100%}</style>
+<title>Cruzative Studio</title>
+<meta name="claude:search" content="Website for Cruzative Studio, a creative studio in Kano, Nigeria. Shows work, THE ICON digital zine, services and naira rates, studio terms, a smart project brief form and a nomination form. Black and off-white editorial look with oxblood accent.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Playfair+Display:ital,wght@0,700;1,700&display=swap">
+<style>
+/* Layout: a film in reels. Black screening-room bands alternate with off-white print pages. Single committed look. */
+:root{--black:#000000;--paper:#F2EDE4;--green:#1F4A3D;--ash:#aaa69e;--ink2:#55524c;
+--disp:'Playfair Display',Georgia,serif;--body:'Cormorant Garamond',Garamond,Georgia,serif;color-scheme:dark}
+body{background:var(--black);color:var(--paper);font:500 20px/1.45 var(--body)}
+*{box-sizing:border-box}
+a{color:inherit}
+h1,h2,h3{font-family:var(--disp);font-weight:700;margin:0;line-height:1.08;text-wrap:balance}
+h1{font-size:clamp(2.5rem,8vw,5.6rem)}h2{font-size:clamp(2rem,5vw,3.2rem)}h3{font-size:1.45rem}
+p{margin:0;max-width:62ch}
+.meta{font:600 14px/1.5 var(--body);letter-spacing:.18em;text-transform:uppercase}
+.wrap{max-width:1160px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+section{padding-block:clamp(48px,8vw,96px)}
+.paper{background:var(--paper);color:var(--black)}
+.green{background:var(--green)}
+.stack{display:flex;flex-direction:column;gap:20px;align-items:flex-start}
+.row{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.grid{display:grid;gap:24px;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));width:100%}
+.grid>*{min-width:0}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:11;background:var(--black);border-bottom:1px solid #ffffff22}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--black);z-index:12}
+header .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:6px 24px;padding-block:12px}
+.logo{font:700 1.35rem var(--disp);text-decoration:none}
+nav{display:flex;flex-wrap:wrap;gap:4px 18px}
+nav a{text-decoration:none;padding-block:4px;border-bottom:2px solid transparent}
+nav a[aria-current]{border-color:currentColor}
+.btn{font:600 14px var(--body);letter-spacing:.16em;text-transform:uppercase;padding:14px 22px;border:1px solid currentColor;background:none;color:inherit;cursor:pointer;text-decoration:none;display:inline-block}
+.btn.solid{background:var(--paper);color:var(--black);border-color:var(--paper)}
+.paper .btn.solid{background:var(--black);color:var(--paper);border-color:var(--black)}
+:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+/* hero */
+.hero{position:relative;overflow:hidden;background:var(--black)}
+.hero video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.45}
+.hero .wrap{position:relative;min-height:min(70vh,620px);display:flex;flex-direction:column;justify-content:flex-end;align-items:flex-start;gap:22px;padding-block:56px}
+.hero h1{max-width:13ch}.hero h1 em{color:currentColor}
+/* work */
+.card{display:flex;flex-direction:column;gap:12px;text-decoration:none}
+.frame{aspect-ratio:16/10;max-width:100%;display:flex;align-items:center;justify-content:center;text-align:center;padding:20px;background:var(--green);color:var(--paper);border:1px solid #ffffff22}
+.frame b{font:italic 700 clamp(1.8rem,5vw,2.8rem) var(--disp)}
+.frame.open{background:none;border:1px dashed currentColor;color:inherit}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips button[aria-pressed="true"]{background:var(--black);color:var(--paper)}
+.list{width:100%;border-top:1px solid currentColor}
+.list a{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 20px;padding:18px 0;border-bottom:1px solid #8886;text-decoration:none}
+.list h3{font-size:clamp(1.3rem,3vw,1.8rem)}
+.reader{width:100%;max-width:420px}
+.reader img{display:block;width:100%}
+/* rates */
+.tier{border-top:3px solid var(--black);padding-top:16px;display:flex;flex-direction:column;gap:10px;align-items:flex-start}
+.price{font:700 2rem var(--disp);color:var(--green);font-variant-numeric:tabular-nums}
+.price s{font:500 1.1rem var(--body);color:var(--ink2);margin-left:10px}
+.tier .btn{margin-top:auto}
+ul{margin:0;padding-left:1.1em}
+details{border-bottom:1px solid #8886;width:100%;padding:14px 0}
+summary{font:700 1.2rem var(--disp);cursor:pointer}
+details p{margin-top:8px}
+/* forms */
+form{display:flex;flex-direction:column;gap:18px;width:100%;max-width:640px}
+fieldset{border:0;padding:0;margin:0;display:flex;flex-direction:column;gap:18px;min-width:0}
+label{display:flex;flex-direction:column;gap:6px;font-weight:600}
+input,select,textarea{font:500 19px var(--body);color:inherit;background:transparent;border:1px solid #8889;padding:11px 12px;width:100%;border-radius:0}
+select option{color:#0d0d0d;background:#fff}
+.paper input,.paper select,.paper textarea{color-scheme:light}
+textarea{min-height:92px;resize:vertical}
+.check{flex-direction:row;align-items:center;gap:10px;font-weight:500}
+.check input{width:20px;height:20px;accent-color:var(--green);flex:none}
+.out{width:100%;max-width:640px;border:2px solid currentColor;padding:20px}
+.out textarea{min-height:240px}
+.sel{user-select:all;font-weight:600;overflow-wrap:anywhere}
+footer{border-top:1px solid #ffffff22;padding-block:40px;color:var(--ash)}
+
+.logo img{display:block;height:26px;width:auto}
+.hero h1 em{color:inherit}
+.hero .bg{position:absolute;top:0;right:0;bottom:0;width:100%;height:100%;object-fit:cover;object-position:50% 20%;opacity:.45}
+@media(min-width:800px){.hero .bg{width:48%;opacity:.9;-webkit-mask-image:linear-gradient(90deg,transparent,#000 45%);mask-image:linear-gradient(90deg,transparent,#000 45%)}}
+.hero video.bg{width:100%;opacity:.5;-webkit-mask-image:none;mask-image:none}
+.thumb{width:100%;aspect-ratio:4/5;object-fit:cover;display:block}
+video.thumb{background:#000}
+.coverimg{display:block;width:100%;max-width:420px;height:auto}
+.masonry{display:flex;gap:12px;align-items:flex-start;width:100%}
+.col{flex:1;min-width:0;display:flex;flex-direction:column;gap:12px}
+.shot{border:0;padding:0;background:none;color:inherit;font:inherit;text-align:left;cursor:zoom-in}
+.shot img{display:block;width:100%;height:auto}
+.shot span{display:block;padding:6px 0 4px;font-size:17px;line-height:1.3}
+#cat{max-width:320px}
+dialog{background:#000;color:var(--paper);border:1px solid #ffffff33;padding:12px;max-width:min(94vw,900px);max-height:94vh}
+dialog::backdrop{background:#000d}
+dialog img{display:block;max-width:100%;max-height:72vh;margin:0 auto 10px}
+.wordmark{display:block;width:100%;max-width:420px;margin:0 auto}
+</style>
+</head>
+<body>
+
+<header><div class="wrap">
+  <a class="logo" href="#home"><img src="images/logo.png" alt="C. Cruzative Studio" width="179" height="26"></a>
+  <nav class="meta" aria-label="Pages"><a href="#work">Work</a><a href="#gallery">Gallery</a><a href="#icon">The Icon</a><a href="#rates">Rates</a><a href="#book">Book</a></nav>
+</div></header>
+<main>
+<div data-page="home">
+  <div class="hero"><div id="heroMedia"></div><div class="wrap">
+    <span class="meta" data-t="home.kicker"></span><h1><span data-t="home.headline"></span> <em data-t="home.highlight"></em></h1><p data-t="home.intro"></p>
+    <div class="row"><a class="btn solid" href="#book">Start a project</a><a class="btn" href="#work">See the work</a></div>
+  </div></div>
+  <section class="paper"><div class="wrap stack"><h2 data-t="home.motto"></h2><p data-t="home.mottoText"></p><div class="grid" id="previews"></div></div></section>
+  <section class="green"><div class="wrap grid" style="align-items:center">
+    <div class="stack"><span class="meta">Our monthly digital zine</span><h2>THE ICON</h2><p data-t="home.iconText"></p><a class="btn solid" href="#icon">Read the issue</a></div>
+    <div id="homeCover"></div></div></section>
+  <section><div class="wrap stack"><h2>What we do</h2><div class="list" id="strip"></div></div></section>
+</div>
+<div data-page="work" hidden><section class="paper"><div class="wrap stack"><h1>Work</h1>
+  <div class="chips" id="filters" role="group" aria-label="Filter work"><button class="btn" data-f="all" aria-pressed="true">All</button><button class="btn" data-f="films" aria-pressed="false">Brand &amp; Artist Films</button><button class="btn" data-f="editorial" aria-pressed="false">Editorial</button><button class="btn" data-f="icon" aria-pressed="false">The Icon</button></div>
+  <div class="grid" id="works"></div></div></section></div>
+<div data-page="gallery" hidden><section><div class="wrap stack"><h1>Gallery</h1>
+  <label>Show<select id="cat"></select></label>
+  <div class="masonry" id="masonry"></div><div id="more" style="height:1px"></div></div></section>
+  <dialog id="box"><img alt=""><p></p><form method="dialog"><button class="btn">Close</button></form></dialog></div>
+<div data-page="icon" hidden>
+  <section><div class="wrap grid" style="align-items:start">
+    <div class="stack"><span class="meta">Monthly digital zine</span><h1>THE ICON</h1><p data-t="icon.intro"></p><label>Issue<select id="issue"></select></label></div>
+    <div class="stack"><div class="reader"><img id="pageImg" alt=""></div><div class="row"><button class="btn" id="prev">Previous</button><span id="count"></span><button class="btn" id="next">Next</button></div></div>
+  </div></section>
+  <section class="paper"><div class="wrap grid">
+    <div class="tier"><span class="meta">Free · Editor's selection</span><h2>The Monthly Cover</h2><p data-t="icon.monthly"></p><a class="btn solid" href="#nominate">Nominate a creative</a></div>
+    <div class="tier"><span class="meta">Paid · Any time of the month</span><h2>Special Edition</h2><p data-t="icon.special"></p><button class="btn solid" data-book="icon-full">Commission an edition</button></div>
+  </div></section>
+  <section class="paper" id="nomSection" style="padding-top:0"><div class="wrap stack"><h2>Nominate an Icon</h2><form id="nomForm">
+      <label>Nominee name or handle<input id="n-who" name="Nominee" required></label>
+      <label>What they do, and why they should cover THE ICON<textarea id="n-why" name="Why them" required></textarea></label>
+      <label>Your name or handle (optional)<input id="n-by" name="Nominated by"></label>
+      <div><button class="btn solid">Prepare nomination</button></div>
+    </form>
+    <div class="out" id="nomOut" hidden></div></div></section>
+</div>
+<div data-page="rates" hidden><section class="paper"><div class="wrap stack" style="gap:48px">
+  <div class="stack"><h1>Services &amp; Rates</h1><p><strong data-t="rates.offer"></strong> <span id="spots"></span></p></div>
+  <div id="menu" class="stack" style="gap:48px"></div>
+  <div class="stack"><h2>Add-ons</h2><div class="list" id="addonList"></div></div>
+  <div class="stack" style="gap:0" id="terms"><h2 style="margin-bottom:12px">Studio terms</h2></div>
+</div></section></div>
+<div data-page="book" hidden>
+  <section><div class="wrap stack"><h1 data-t="settings.bookHeadline"></h1><p data-t="settings.bio"></p>
+    <p>Email <span class="sel" data-t="settings.email"></span><br>WhatsApp <span class="sel" data-t="settings.whatsappShown"></span></p>
+    <div class="row"><a class="btn solid" id="wa" target="_blank" rel="noopener">Chat on WhatsApp</a><a class="btn" href="https://instagram.com/cruzative.studio" target="_blank" rel="noopener">Instagram</a></div>
+    <p class="meta">Brief → review in 24–48 hours → invoice → 50% deposit locks your date → production &amp; delivery</p></div></section>
+  <section class="paper"><div class="wrap stack"><h2>Project brief</h2><form id="briefForm">
+      <label>Your name<input id="u-name" name="Name" autocomplete="name" required></label>
+      <label>Brand or stage name<input id="u-brand" name="Brand / stage name" required></label>
+      <label>WhatsApp number<input id="u-wa" name="WhatsApp" type="tel" autocomplete="tel" required></label>
+      <label>Instagram handle<input id="u-ig" name="Instagram" placeholder="@" required></label>
+      <label>Service<select id="service" name="Service" required></select></label>
+      <label>Preferred shoot date<input id="u-date" name="Preferred date" type="date"></label>
+      <label>Shoot location<input id="u-loc" name="Location"></label>
+
+      <fieldset data-for="photo">
+        <label>What is the shoot for?<textarea id="p-why" name="Purpose of shoot" required></textarea></label>
+        <label>Mood, vibe and visual reference links<textarea id="p-mood" name="Mood and references"></textarea></label>
+        <label>Number of outfits or looks<input id="p-looks" name="Looks" type="number" min="1" value="1"></label>
+      </fieldset>
+      <fieldset data-for="film">
+        <label>The core story or message<textarea id="f-story" name="Story" required></textarea></label>
+        <label>Delivery format<select id="f-ratio" name="Aspect ratio"><option>16:9 only</option><option>9:16 only</option><option>16:9 master + 9:16 cutdowns</option></select></label>
+        <label>Script status<select id="f-script" name="Script"><option>Build from scratch</option><option>I have a rough idea</option></select></label>
+        <label>Reference links<textarea id="f-refs" name="References"></textarea></label>
+      </fieldset>
+      <fieldset data-for="icon-full icon-remote">
+        <label>What milestone are we celebrating?<input id="i-mile" name="Milestone" required></label>
+        <label>2–3 key interview topics<textarea id="i-topics" name="Interview topics" required></textarea></label>
+        <label>Back cover<select id="i-back" name="Back cover"><option>High-res PNG/SVG logo and booking links ready</option><option>Use a clean typographic wordmark</option></select></label>
+      </fieldset>
+      <fieldset data-for="icon-remote">
+        <label>Photos<select id="i-photos" name="Remote photo check"><option>8–12 high-res photos and photographer credit ready</option><option>I need a Creative Direction Pack first</option></select></label>
+      </fieldset>
+      <fieldset data-for="direction">
+        <label>What is being shot, and who is filming?<textarea id="d-what" name="Shoot and filmer" required></textarea></label>
+        <label>Target shoot date<input id="d-date" name="Target shoot date" type="date"></label>
+        <label>Brand handle and 2–3 visual references<textarea id="d-refs" name="Handle and references" required></textarea></label>
+      </fieldset>
+      <fieldset data-for="photo icon-full icon-remote"><span class="meta">Add-ons</span><div id="addons" class="stack" style="gap:10px"></div></fieldset>
+      <label class="check"><input type="checkbox" id="u-terms" required><span>I have read the <a href="#rates">studio terms</a>, including the non-refundable 50% deposit.</span></label>
+      <div><button class="btn solid">Prepare my brief</button></div>
+    </form>
+    <div class="out" id="briefOut" hidden></div></div></section>
+</div>
+</main>
+<footer><div class="wrap stack" style="align-items:center"><img class="wordmark" src="images/wordmark.jpg" alt="Cruzative"><div class="row" style="justify-content:center"><span class="sel" data-t="settings.email"></span><a href="https://instagram.com/cruzative.studio" target="_blank" rel="noopener">@cruzative.studio</a></div></div></footer>
+<script>
+const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
+const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const src=p=>esc(String(p||"").replace(/^\//,""));
+let C={};
+const FORMS={photo:"photo",film:"film"};
+
+function render(){
+  const {home,work,gallery,icon,rates,settings}=C;
+  $$("[data-t]").forEach(el=>{const [a,b]=el.dataset.t.split(".");el.textContent=C[a][b]||""});
+  $("#heroMedia").innerHTML=home.heroVideo?`<video class="bg" src="${src(home.heroVideo)}" muted loop playsinline ${matchMedia("(prefers-reduced-motion: reduce)").matches?"":"autoplay"}></video>`:home.heroImage?`<img class="bg" src="${src(home.heroImage)}" alt="">`:"";
+  const card=w=>`<div class="card">${w.video?`<video class="thumb" src="${src(w.video)}" ${w.image?`poster="${src(w.image)}"`:""} controls playsinline preload="metadata"></video>`:w.image?`<img class="thumb" src="${src(w.image)}" alt="${esc(w.title)}" loading="lazy">`:`<div class="frame"><b>${esc(w.title)}</b></div>`}<h3>${esc(w.title)}</h3><span class="meta">${esc(w.kind)}</span><p>${esc(w.text)}</p>${/^(https?:\/\/|#)/.test(w.link||"")?`<a href="${esc(w.link)}" ${w.link[0]==="#"?"":'target="_blank" rel="noopener"'}>${esc(w.linkText||"View")}</a>`:""}</div>`;
+  const items=work.items||[];
+  $("#previews").innerHTML=items.slice(0,4).map(card).join("");
+  const works=f=>{const l=items.filter(w=>f==="all"||w.type===f);$("#works").innerHTML=l.length?l.map(card).join(""):'<p>Nothing published here yet. <a href="#book">Yours could be the first.</a></p>'};
+  works("all");
+  $("#filters").onclick=e=>{const b=e.target.closest("button");if(!b)return;$$("#filters button").forEach(x=>x.setAttribute("aria-pressed",x===b));works(b.dataset.f)};
+
+  // THE ICON reader
+  const issues=(icon.issues||[]).filter(i=>i.pages&&i.pages.length);
+  let n=0,p=0;
+  const show=()=>{const g=issues[n].pages;p=Math.max(0,Math.min(g.length-1,p));$("#pageImg").src=src(g[p]);$("#pageImg").alt=issues[n].title+", page "+(p+1);$("#count").textContent=(p+1)+" / "+g.length};
+  if(issues.length){
+    $("#issue").innerHTML=issues.map((i,k)=>`<option value="${k}">${esc(i.title)}</option>`).join("");
+    $("#issue").onchange=e=>{n=+e.target.value;p=0;show()};$("#prev").onclick=()=>{p--;show()};$("#next").onclick=()=>{p++;show()};show();
+    $("#homeCover").innerHTML=`<a href="#icon"><img class="coverimg" src="${src(issues[0].pages[0])}" alt="${esc(issues[0].title)} cover"></a>`;
+  }
+
+  // rates, driven by content so the form and home strip stay in step
+  const groups=rates.groups||[];
+  $("#menu").innerHTML=groups.map(g=>`<div class="stack"><h2>${esc(g.name)}</h2><div class="grid">${(g.tiers||[]).map(t=>`<div class="tier"><h3>${esc(t.name)}</h3><div class="price">${esc(t.price)}${t.was?`<s aria-label="standard price">${esc(t.was)}</s>`:""}</div><ul>${String(t.includes||"").split("\n").filter(Boolean).map(i=>`<li>${esc(i)}</li>`).join("")}</ul><p><em>Delivered within ${esc(t.time)}</em></p><button class="btn solid" data-book="${esc(t.form)}" data-tier="${esc(g.name+": "+t.name)}">Book this</button></div>`).join("")}</div></div>`).join("");
+  const num=s=>+String(s).replace(/\D/g,"");
+  $("#strip").innerHTML=groups.map(g=>{const t=[...(g.tiers||[])].sort((a,b)=>num(a.price)-num(b.price));return t.length?`<a href="#rates"><h3>${esc(g.name)}</h3><span>${t.length>1?"from ":""}${esc(t[0].price)}</span></a>`:""}).join("");
+  $("#addonList").innerHTML=(rates.addons||[]).map(a=>`<a href="#book"><span>${esc(a.name)}</span><span>${esc(a.price)}</span></a>`).join("");
+  $("#terms").insertAdjacentHTML("beforeend",(rates.terms||[]).map(t=>`<details><summary>${esc(t.title)}</summary><p>${esc(t.text)}</p></details>`).join(""));
+  if(typeof settings.spotsTaken==="number")$("#spots").textContent=`${Math.max(0,15-settings.spotsTaken)} of 15 spots left.`;
+  $("#service").innerHTML='<option value="">Choose a service</option>'+groups.map(g=>`<optgroup label="${esc(g.name)}">${(g.tiers||[]).map(t=>`<option value="${esc(t.form)}" data-tier="${esc(g.name+": "+t.name)}">${esc(g.name)}: ${esc(t.name)} (${esc(t.price)})</option>`).join("")}</optgroup>`).join("");
+  $("#addons").innerHTML=(rates.addons||[]).filter(a=>a.photo||a.zineFull||a.zineRemote).map((a,i)=>`<label class="check" data-for="${[a.photo&&"photo",a.zineFull&&"icon-full",a.zineRemote&&"icon-remote"].filter(Boolean).join(" ")}"><input type="checkbox" id="addon${i}" name="Add-on" value="${esc(a.name)} (${esc(a.price)})">${esc(a.name)}, ${esc(a.price)}</label>`).join("");
+  $("#service").onchange=conditional;conditional();
+  const wa=String(settings.whatsapp||"").replace(/\D/g,"");$("#wa").hidden=!wa;$("#wa").href="https://wa.me/"+wa;
+  setupGallery(gallery.images||[]);
+}
+
+function conditional(){
+  const key=$("#service").value;
+  $$("#briefForm [data-for]").forEach(el=>{const on=el.dataset.for.split(" ").includes(key);el.hidden=!on;if(el.tagName==="FIELDSET")el.disabled=!on;else $("input",el).disabled=!on});
+}
+
+/* Gallery: loads 12 at a time as you scroll, each into the shortest column. */
+let startGallery=()=>{};
+function setupGallery(all){
+  const cats=[...new Set(all.map(i=>(i.category||"").trim()).filter(Boolean))];
+  $("#cat").innerHTML='<option value="">Everything</option>'+cats.map(c=>`<option>${esc(c)}</option>`).join("");
+  let list=[],at=0,cols=[],run=0,busy=false;
+  const near=()=>!$('[data-page="gallery"]').hidden&&$("#more").getBoundingClientRect().top<innerHeight+600;
+  async function more(){
+    if(busy||at>=list.length||!near())return;
+    busy=true;const mine=run,batch=list.slice(at,at+12);at+=batch.length;
+    const loaded=await Promise.all(batch.map(d=>new Promise(ok=>{const im=new Image();im.onload=()=>ok([d,im]);im.onerror=()=>ok(null);im.src=String(d.image||"").replace(/^\//,"")})));
+    if(mine!==run)return;
+    for(const x of loaded.filter(Boolean)){
+      const [d,im]=x,b=document.createElement("button");b.type="button";b.className="shot";
+      im.alt=d.description||d.category||"Cruzative Studio still";b.append(im);
+      if(d.description){const s=document.createElement("span");s.textContent=d.description;b.append(s)}
+      b.onclick=()=>{$("#box img").src=im.src;$("#box img").alt=im.alt;$("#box p").textContent=d.description||"";$("#box").showModal()};
+      cols.reduce((a,c)=>c.offsetHeight<a.offsetHeight?c:a).append(b);
+    }
+    busy=false;more();
+  }
+  function reset(){
+    run++;busy=false;at=0;const c=$("#cat").value;list=all.filter(i=>!c||(i.category||"").trim()===c);
+    const m=$("#masonry");m.innerHTML="";const k=innerWidth<600?2:innerWidth<1000?3:4;
+    cols=Array.from({length:k},()=>{const d=document.createElement("div");d.className="col";m.append(d);return d});more();
+  }
+  $("#cat").onchange=reset;
+  let started=false;startGallery=()=>{started?more():(started=true,reset())};
+  addEventListener("scroll",more,{passive:true});
+  let w=innerWidth;addEventListener("resize",()=>{if(innerWidth!==w){w=innerWidth;if(started)reset()}});
+}
+
+function route(){
+  let h=location.hash.slice(1)||"home";const nom=h==="nominate";if(nom)h="icon";
+  if(!$(`[data-page="${h}"]`))h="home";
+  $$("[data-page]").forEach(x=>x.hidden=x.dataset.page!==h);
+  $$("nav a").forEach(a=>a.getAttribute("href")==="#"+h?a.setAttribute("aria-current","page"):a.removeAttribute("aria-current"));
+  nom?$("#nomSection").scrollIntoView():scrollTo(0,0);
+  if(h==="gallery")startGallery();
+}
+document.addEventListener("click",e=>{const b=e.target.closest("[data-book]");if(!b)return;
+  const o=$$("#service option").find(o=>b.dataset.tier?o.dataset.tier===b.dataset.tier:o.value===b.dataset.book);if(o)o.selected=true;
+  conditional();location.hash="book";setTimeout(()=>$("#briefForm").scrollIntoView(),60)});
+
+function wire(form,out,subject){
+  form.addEventListener("input",()=>out.hidden=true);
+  form.addEventListener("submit",async e=>{
+    e.preventDefault();
+    const lines=[];
+    for(const el of form.elements){
+      if(!el.name||el.tagName==="FIELDSET"||el.matches(":disabled")||(el.type==="checkbox"&&!el.checked)||!el.value)continue;
+      lines.push(`${el.name}: ${el.tagName==="SELECT"?el.selectedOptions[0].text:el.value}`);
+    }
+    const text=lines.join("\n"),{settings}=C;out.hidden=false;
+    if(settings.formEndpoint){
+      out.textContent="Sending…";
+      try{const r=await fetch(settings.formEndpoint,{method:"POST",headers:{"Content-Type":"application/json",Accept:"application/json"},body:JSON.stringify({subject,message:text})});
+        if(!r.ok)throw 0;out.textContent="Sent. We review briefs within 24–48 hours.";form.reset();conditional();return}catch{}
+    }
+    const wa=String(settings.whatsapp||"").replace(/\D/g,"");
+    out.innerHTML=`<div class="stack"><h3>One more step: send it to us</h3><p>It has not been sent yet. Send it on WhatsApp, or copy it and email <span class="sel">${esc(settings.email)}</span></p><textarea readonly aria-label="Your message">${esc(text)}</textarea><div class="row">${wa?`<a class="btn solid" target="_blank" rel="noopener" href="https://wa.me/${wa}?text=${encodeURIComponent(subject+"\n"+text)}">Send on WhatsApp</a>`:""}<button type="button" class="btn" data-copy>Copy message</button><a class="btn" target="_blank" rel="noopener" href="mailto:${esc(settings.email)}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(text)}">Open email app</a></div><span role="status"></span></div>`;
+    $("[data-copy]",out).onclick=()=>{const t=$("textarea",out),s=$("[role=status]",out),no=()=>{t.select();s.textContent="Text selected. Copy it from your device menu."};navigator.clipboard?navigator.clipboard.writeText(t.value).then(()=>s.textContent="Copied",no):no()};
+    out.scrollIntoView({block:"nearest"});
+  });
+}
+wire($("#briefForm"),$("#briefOut"),"Cruzative project brief");
+wire($("#nomForm"),$("#nomOut"),"THE ICON nomination");
+
+Promise.all(["home","work","gallery","icon","rates","settings"].map(async k=>C[k]=await (await fetch(`content/${k}.json`,{cache:"no-cache"})).json()))
+ .then(()=>{render();addEventListener("hashchange",route);route()})
+ .catch(()=>$("main").insertAdjacentHTML("afterbegin",'<p class="wrap" style="padding-block:24px">The page content could not load. Refresh, or message us on Instagram at @cruzative.studio.</p>'));
+</script>
+</body>
+</html>

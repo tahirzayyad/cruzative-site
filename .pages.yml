@@ -1,0 +1,372 @@
+{
+  "media": {
+    "input": "images",
+    "output": "images"
+  },
+  "content": [
+    {
+      "name": "gallery",
+      "label": "Gallery",
+      "type": "file",
+      "path": "content/gallery.json",
+      "format": "json",
+      "fields": [
+        {
+          "name": "images",
+          "label": "Pictures",
+          "type": "object",
+          "list": true,
+          "fields": [
+            {
+              "name": "image",
+              "label": "Picture",
+              "type": "image"
+            },
+            {
+              "name": "description",
+              "label": "Description",
+              "type": "text"
+            },
+            {
+              "name": "category",
+              "label": "Category (shoot or feature name)",
+              "type": "string"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "work",
+      "label": "Work",
+      "type": "file",
+      "path": "content/work.json",
+      "format": "json",
+      "fields": [
+        {
+          "name": "items",
+          "label": "Projects",
+          "type": "object",
+          "list": true,
+          "fields": [
+            {
+              "name": "type",
+              "label": "Type",
+              "type": "select",
+              "options": {
+                "values": [
+                  "films",
+                  "editorial",
+                  "icon"
+                ]
+              }
+            },
+            {
+              "name": "title",
+              "label": "Title",
+              "type": "string"
+            },
+            {
+              "name": "kind",
+              "label": "Label",
+              "type": "string"
+            },
+            {
+              "name": "text",
+              "label": "Description",
+              "type": "text"
+            },
+            {
+              "name": "image",
+              "label": "Picture",
+              "type": "image"
+            },
+            {
+              "name": "video",
+              "label": "Video file (under 25 MB)",
+              "type": "file"
+            },
+            {
+              "name": "link",
+              "label": "Link",
+              "type": "string"
+            },
+            {
+              "name": "linkText",
+              "label": "Link text",
+              "type": "string"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "icon",
+      "label": "THE ICON",
+      "type": "file",
+      "path": "content/icon.json",
+      "format": "json",
+      "fields": [
+        {
+          "name": "intro",
+          "label": "Introduction",
+          "type": "text"
+        },
+        {
+          "name": "monthly",
+          "label": "Monthly cover text",
+          "type": "text"
+        },
+        {
+          "name": "special",
+          "label": "Special edition text",
+          "type": "text"
+        },
+        {
+          "name": "issues",
+          "label": "Issues (newest first)",
+          "type": "object",
+          "list": true,
+          "fields": [
+            {
+              "name": "title",
+              "label": "Title",
+              "type": "string"
+            },
+            {
+              "name": "pages",
+              "label": "Pages, in order",
+              "type": "image",
+              "options": {
+                "multiple": true
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "home",
+      "label": "Home",
+      "type": "file",
+      "path": "content/home.json",
+      "format": "json",
+      "fields": [
+        {
+          "name": "kicker",
+          "label": "Small line",
+          "type": "string"
+        },
+        {
+          "name": "headline",
+          "label": "Headline",
+          "type": "string"
+        },
+        {
+          "name": "highlight",
+          "label": "Headline ending (italic)",
+          "type": "string"
+        },
+        {
+          "name": "intro",
+          "label": "Introduction",
+          "type": "text"
+        },
+        {
+          "name": "heroImage",
+          "label": "Top picture",
+          "type": "image"
+        },
+        {
+          "name": "heroVideo",
+          "label": "Top video (under 25 MB)",
+          "type": "file"
+        },
+        {
+          "name": "motto",
+          "label": "Motto",
+          "type": "string"
+        },
+        {
+          "name": "mottoText",
+          "label": "Motto text",
+          "type": "text"
+        },
+        {
+          "name": "iconText",
+          "label": "THE ICON banner text",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "name": "rates",
+      "label": "Services and rates",
+      "type": "file",
+      "path": "content/rates.json",
+      "format": "json",
+      "fields": [
+        {
+          "name": "offer",
+          "label": "Launch offer",
+          "type": "text"
+        },
+        {
+          "name": "groups",
+          "label": "Services",
+          "type": "object",
+          "list": true,
+          "fields": [
+            {
+              "name": "name",
+              "label": "Service",
+              "type": "string"
+            },
+            {
+              "name": "tiers",
+              "label": "Packages",
+              "type": "object",
+              "list": true,
+              "fields": [
+                {
+                  "name": "name",
+                  "label": "Package",
+                  "type": "string"
+                },
+                {
+                  "name": "price",
+                  "label": "Price",
+                  "type": "string"
+                },
+                {
+                  "name": "was",
+                  "label": "Standard price",
+                  "type": "string"
+                },
+                {
+                  "name": "time",
+                  "label": "Delivery time",
+                  "type": "string"
+                },
+                {
+                  "name": "includes",
+                  "label": "What is included (one per line)",
+                  "type": "text"
+                },
+                {
+                  "name": "form",
+                  "label": "Which brief questions",
+                  "type": "select",
+                  "options": {
+                    "values": [
+                      "film",
+                      "photo",
+                      "icon-full",
+                      "icon-remote",
+                      "direction"
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "addons",
+          "label": "Add-ons",
+          "type": "object",
+          "list": true,
+          "fields": [
+            {
+              "name": "name",
+              "label": "Name",
+              "type": "string"
+            },
+            {
+              "name": "price",
+              "label": "Price",
+              "type": "string"
+            },
+            {
+              "name": "photo",
+              "label": "Offer on photography",
+              "type": "boolean"
+            },
+            {
+              "name": "zineFull",
+              "label": "Offer on full zine",
+              "type": "boolean"
+            },
+            {
+              "name": "zineRemote",
+              "label": "Offer on remote zine",
+              "type": "boolean"
+            }
+          ]
+        },
+        {
+          "name": "terms",
+          "label": "Studio terms",
+          "type": "object",
+          "list": true,
+          "fields": [
+            {
+              "name": "title",
+              "label": "Title",
+              "type": "string"
+            },
+            {
+              "name": "text",
+              "label": "Text",
+              "type": "text"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "settings",
+      "label": "Contact, bio and spots",
+      "type": "file",
+      "path": "content/settings.json",
+      "format": "json",
+      "fields": [
+        {
+          "name": "email",
+          "label": "Email",
+          "type": "string"
+        },
+        {
+          "name": "whatsapp",
+          "label": "WhatsApp (digits only)",
+          "type": "string"
+        },
+        {
+          "name": "whatsappShown",
+          "label": "WhatsApp as shown",
+          "type": "string"
+        },
+        {
+          "name": "spotsTaken",
+          "label": "Founding spots taken",
+          "type": "number"
+        },
+        {
+          "name": "formEndpoint",
+          "label": "Form service link (optional)",
+          "type": "string"
+        },
+        {
+          "name": "bookHeadline",
+          "label": "Booking headline",
+          "type": "string"
+        },
+        {
+          "name": "bio",
+          "label": "Studio bio",
+          "type": "text"
+        }
+      ]
+    }
+  ]
+}
